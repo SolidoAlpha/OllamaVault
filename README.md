@@ -1,5 +1,7 @@
 # OllamaVault
 
+[![CI](https://github.com/SolidoAlpha/OllamaVault/actions/workflows/ci.yml/badge.svg)](https://github.com/SolidoAlpha/OllamaVault/actions/workflows/ci.yml)
+
 Minimal, privacy-first **local RAG (Retrieval-Augmented Generation)** CLI for querying Markdown and text notes using **Ollama** — 100% offline, zero external vector DB required.
 
 ## Features
