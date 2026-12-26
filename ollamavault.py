@@ -72,18 +72,8 @@ def main() -> None:
 
     chunks = load_chunks(args.docs)
     top = rank_chunks(args.question, chunks)
-    context = "
-
----
-
-".join(f"[{c['source']}]
-{c['text']}" for c in top)
-    prompt = f"Answer concisely using only the context below.
-
-Context:
-{context}
-
-Question: {args.question}"
+    context = "\n\n---\n\n".join(f"[{c['source']}]\n{c['text']}" for c in top)
+    prompt = f"Answer concisely using only the context below.\n\nContext:\n{context}\n\nQuestion: {args.question}"
     print(ask_ollama(args.endpoint, args.model, prompt))
 
 
